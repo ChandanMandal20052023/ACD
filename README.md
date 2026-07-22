@@ -19,8 +19,8 @@ A production-grade, enterprise Next.js (App Router) recreation and architectural
 
 ## 🚀 Live Links
 
-- **Live Deployed Application**: [https://accredian-enterprise-clone.vercel.app](https://accredian-enterprise-clone.vercel.app) *(Replace with your Vercel URL)*
-- **GitHub Repository**: `https://github.com/your-username/accredian-enterprise`
+- **Live Deployed Application**: https://acd-gules.vercel.app/
+- **GitHub Repository**:https://github.com/ChandanMandal20052023/ACD
 
 ---
 
@@ -48,7 +48,7 @@ Make sure you have the following installed on your machine:
 ### Step 1: Clone the Repository
 Open your terminal and run:
 ```bash
-git clone https://github.com/your-username/accredian-enterprise.git
+git clone https://github.com/ChandanMandal20052023/ACD
 cd accredian-enterprise
 ```
 
