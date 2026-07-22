@@ -49,7 +49,7 @@ Make sure you have the following installed on your machine:
 Open your terminal and run:
 ```bash
 git clone https://github.com/ChandanMandal20052023/ACD
-cd accredian-enterprise
+cd ACD
 ```
 
 ---
