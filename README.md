@@ -223,6 +223,14 @@ accredian-enterprise/
 
 ## 🔮 Improvements With More Time
 
-1. **Database Integration**: Connect `/api/leads` to a PostgreSQL database via Prisma or Supabase, or send leads directly to a CRM (e.g. HubSpot / Salesforce webhook).
-2. **Entrance Animations**: Add scroll-triggered entrance animations using Framer Motion.
-3. **Automated E2E Testing**: Add Playwright / Cypress integration tests for navigation, accordion state, and form submission.
+- **Backend Integration:** Connect the lead submission API to a PostgreSQL database using Prisma or Supabase to persist form submissions instead of using a mock endpoint.
+
+- **Admin Dashboard:** Build a simple dashboard to view, search, and manage submitted leads with pagination and filtering.
+
+- **Enhanced User Experience:** Add smooth scroll-based animations and page transitions using Framer Motion while maintaining good performance and accessibility.
+
+- **Comprehensive Testing:** Introduce unit tests for reusable components and end-to-end testing with Playwright to verify navigation, form submission, and FAQ interactions.
+
+- **Performance & SEO:** Further optimize Lighthouse scores through image optimization, code splitting, metadata enhancements, sitemap generation, and structured data for better search visibility.
+
+- **Scalability:** Integrate a production-ready backend (such as Django REST Framework or Next.js with PostgreSQL) to support authentication, lead management, and future enterprise features.
